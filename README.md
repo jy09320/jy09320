@@ -46,8 +46,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=jy09320&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jy09320&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jy09320&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jy09320&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=jy09320&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
