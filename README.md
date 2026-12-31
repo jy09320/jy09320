@@ -34,7 +34,7 @@
 
 | 项目 | 简介 |
 |---|---|
-| [**StoryWeave**](https://github.com/jy09320/StoryWeave) | AI 长篇小说创作平台：Planner → Retriever → Writer → Checker 多阶段续写流水线、结构化记忆、向量检索与原作知识库 |
+| [**Ouki（偶记）**](https://github.com/jy09320/Ouki) | 面向同人作者的 AI 长篇小说创作与阅读平台：原作资料库、阅读引擎、多阶段续写流水线与结构化记忆 |
 | [**mini-agent**](https://github.com/jy09320/mini-agent) | 手写极简 Agent 运行时：多工具调用、多会话隔离、上下文压缩与 token 预算管理 |
 
 ## 📊 GitHub Stats
