@@ -2,13 +2,13 @@
 
 <img src="https://raw.githubusercontent.com/jy09320/jy09320/main/assets/banner.jpg" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+JinYue+%E2%9C%A8;Building+AI+agents+%26+data+platforms;Embodied+AI+%C2%B7+Robotics+%C2%B7+StoryWeave)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+JinYue+%E2%9C%A8;Building+AI+agents+%26+data+platforms;Embodied+AI+%C2%B7+Robotics+%C2%B7+Ouki)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=jy09320&style=flat-square&color=7aa2f7&label=Profile+views)
 
 </div>
 
-| <img src="https://github.com/jy09320.png" width="180" /> | 👨‍💻 关于我 (About Me)<br>🎓 **27 届毕业生**，Java 后端 / AI 应用开发方向，有三段实习经历：军工、医疗科技与具身智能数据平台。<br>🔭 **目前正在专注于：** StoryWeave / Ouki（偶记）——面向同人作者的 AI 长篇小说创作与阅读平台。<br>🌱 **正在学习：** Agent 框架、RAG 与模型微调。<br>📚 **刚结束考研**，被 27 年 408 老头肘击了，缓一缓再战春招。<br>🎮 **在玩的游戏：** NIKKE、鸣潮、王者荣耀。<br>🤔 **主要兴趣：** 二次元、看番，偶尔和女朋友一起出 Cos。<br>✍️ **同人文写手**，在老福特（LOFTER）写文，所以才做了 StoryWeave。<br>⚡ **有趣的事实：** *白天调机器人数据，晚上写同人文平台。* |
+| <img src="https://github.com/jy09320.png" width="180" /> | 👨‍💻 关于我 (About Me)<br>🎓 **27 届毕业生**，全栈 / AI 应用开发方向。<br>💼 **三段实习经历：** 在军工、医疗科技、具身智能行业担任全栈开发实习生。<br>🔭 **目前正在专注于：** Ouki（偶记）——面向同人作者的 AI 长篇小说创作与阅读平台。<br>📚 **刚结束考研**，被 27 年 408 老头肘击了，缓一缓再战春招。<br>🎮 **在玩的游戏：** NIKKE、鸣潮、王者荣耀。<br>🤔 **主要兴趣：** 二次元、看番，偶尔和女朋友一起出 Cos。<br>✍️ **同人文写手**，在老福特（LOFTER）写文，所以才做了 Ouki。<br>⚡ **有趣的事实：** *白天调机器人数据，晚上写同人文平台。* |
 |---|---|
 
 ## 🛠️ Tech Stack
@@ -35,7 +35,7 @@
 | 项目 | 简介 |
 |---|---|
 | [**Ouki（偶记）**](https://github.com/jy09320/Ouki) | 面向同人作者的 AI 长篇小说创作与阅读平台：原作资料库、阅读引擎、多阶段续写流水线与结构化记忆 |
-| **cpg-guard** 🔒 Private | 毕业设计论文工作：Agent 代码审查盲区检测与路径证据可视化——基于代码属性图（CPG）的路径证据构建与消融实验，检测 AI 审查漏报的跨函数缺陷 |
+| **cpg-guard** 🔒 Private | Agent 代码审查盲区检测与路径证据可视化——基于代码属性图（CPG）的路径证据构建与消融实验，检测 AI 审查漏报的跨函数缺陷。论文完成后开源 |
 
 ## 📊 GitHub Stats
 
