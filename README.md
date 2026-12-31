@@ -37,12 +37,10 @@
 | [**Ouki（偶记）**](https://github.com/jy09320/Ouki) | 面向同人作者的 AI 长篇小说创作与阅读平台：原作资料库、阅读引擎、多阶段续写流水线与结构化记忆 |
 | **cpg-guard** 🔒 Private | Agent 代码审查盲区检测与路径证据可视化——基于代码属性图（CPG）的路径证据构建与消融实验，检测 AI 审查漏报的跨函数缺陷。论文完成后开源 |
 
-## 📊 GitHub Stats
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jy09320&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jy09320&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=jy09320&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
