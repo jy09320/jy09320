@@ -37,11 +37,6 @@
 | [**StoryWeave**](https://github.com/jy09320/StoryWeave) | AI 长篇小说创作平台：Planner → Retriever → Writer → Checker 多阶段续写流水线、结构化记忆、向量检索与原作知识库 |
 | [**mini-agent**](https://github.com/jy09320/mini-agent) | 手写极简 Agent 运行时：多工具调用、多会话隔离、上下文压缩与 token 预算管理 |
 
-## 🏆 GitHub Trophy
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=jy09320&theme=onedark&no-frame=true&column=7&margin-w=15&margin-h=15" />
-</div>
-
 ## 📊 GitHub Stats
 
 <div align="center">
