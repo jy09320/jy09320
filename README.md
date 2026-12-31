@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2a3a5e,100:4a7ebb&height=180&section=header&text=JinYue&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20%2F%20AI%20Application%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://raw.githubusercontent.com/jy09320/jy09320/main/assets/banner.jpg" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+JinYue+%E2%9C%A8;Building+AI+agents+%26+data+platforms;Embodied+AI+%C2%B7+Robotics+%C2%B7+StoryWeave)](https://git.io/typing-svg)
 
@@ -8,13 +8,8 @@
 
 </div>
 
-## 🌙 About Me
-
-- 🎓 2027 届软件工程本科，方向 **Java 后端 / AI 应用开发**
-- 🤖 有具身智能数据平台后端实习经历，关注机器人数据采集与处理链路
-- ✍️ 正在做 **StoryWeave / Ouki（偶记）**——面向同人作者的 AI 长篇小说创作与阅读平台
-- 🌱 正在补强 Agent 框架、RAG 与模型微调
-- 🎧 喜欢 Phonk、日系音乐和二次元
+| <img src="https://github.com/jy09320.png" width="180" /> | 👨‍💻 关于我 (About Me)<br>🔭 **目前正在专注于：** 具身智能数据平台与 AI 应用开发，正在做 StoryWeave / Ouki（偶记）。<br>🌱 **正在学习：** Agent 框架、RAG 与模型微调。<br>🤔 **主要兴趣：** 编程、二次元文化、Phonk 与日系音乐。<br>⚡ **有趣的事实：** *白天调机器人数据，晚上写同人文平台。* |
+|---|---|
 
 ## 🛠️ Tech Stack
 
@@ -41,6 +36,11 @@
 |---|---|
 | [**StoryWeave**](https://github.com/jy09320/StoryWeave) | AI 长篇小说创作平台：Planner → Retriever → Writer → Checker 多阶段续写流水线、结构化记忆、向量检索与原作知识库 |
 | [**mini-agent**](https://github.com/jy09320/mini-agent) | 手写极简 Agent 运行时：多工具调用、多会话隔离、上下文压缩与 token 预算管理 |
+
+## 🏆 GitHub Trophy
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=jy09320&theme=onedark&no-frame=true&column=7&margin-w=15&margin-h=15" />
+</div>
 
 ## 📊 GitHub Stats
 
